@@ -1,0 +1,10 @@
+name: pub_race
+description: Stress test of concurrent pub processes sharing a cache and git dependencies.
+publish_to: none
+
+environment:
+  sdk: ^3.7.0
+
+dependencies:
+  path: ^1.9.0
+  process_run: ^1.4.0
